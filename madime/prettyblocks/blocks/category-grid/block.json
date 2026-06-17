@@ -1,0 +1,21 @@
+{
+  "name": "Grille de catégories Madime",
+  "description": "Grille responsive de catégories/visuels cliquables (repeater).",
+  "code": "madime_category_grid",
+  "tab": "general",
+  "need_reload": true,
+  "templates": {
+    "default": "category-grid.tpl"
+  },
+  "config": {
+    "repeater": {
+      "name": "Éléments",
+      "nameFrom": "label",
+      "groups": {
+        "image": { "type": "fileupload", "label": "Image" },
+        "label": { "type": "text",       "label": "Libellé", "default": "Catégorie" },
+        "link":  { "type": "text",       "label": "Lien",    "default": "" }
+      }
+    }
+  }
+}

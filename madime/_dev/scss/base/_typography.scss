@@ -1,0 +1,29 @@
+// =============================================================================
+// Madime — Typographie de base
+// =============================================================================
+
+body {
+  font-family: $font-base;
+  font-size: $fs-base;
+  font-weight: $fw-regular;
+  color: $ink-700;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: $font-headings;
+  font-weight: $fw-bold;
+  color: $ink-900;
+}
+
+h1, .h1 { font-size: $fs-h1; }
+h2, .h2 { font-size: $fs-h2; }
+h3, .h3 { font-size: $fs-h3; }
+
+a {
+  color: $brand-primary;
+  @include smooth(color);
+
+  &:hover,
+  &:focus { color: darken($brand-primary, 8%); }
+}

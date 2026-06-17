@@ -1,0 +1,16 @@
+// =============================================================================
+// Madime — Header (placeholder — à aligner sur la maquette Figma)
+// =============================================================================
+
+#header {
+  background-color: $white;
+  box-shadow: $shadow-sm;
+
+  .header-top { padding-block: $space-sm; }
+
+  // Exemple d'adaptation responsive du logo.
+  .header-logo img {
+    max-height: 48px;
+    @include up(lg) { max-height: 64px; }
+  }
+}

@@ -1,0 +1,38 @@
+// =============================================================================
+// Madime — Page d'accueil & blocs PrettyBlocks
+// (placeholder — à aligner sur la maquette Figma)
+// =============================================================================
+
+// Bloc Hero (cf. prettyblocks/blocks/hero)
+.mdm-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 360px;
+  padding: $space-lg;
+  border-radius: $radius-lg;
+  background-size: cover;
+  background-position: center;
+  color: $white;
+
+  @include up(lg) { min-height: 520px; padding: $space-xl; }
+
+  &__title { font-size: $fs-h1; margin-bottom: $space-sm; }
+  &__subtitle { font-size: $fs-lg; margin-bottom: $space-md; }
+}
+
+// Bloc grille de catégories (cf. prettyblocks/blocks/category-grid)
+.mdm-category-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-sm;
+
+  @include up(sm) { grid-template-columns: repeat(2, 1fr); }
+  @include up(lg) { grid-template-columns: repeat(4, 1fr); }
+
+  &__item {
+    position: relative;
+    border-radius: $radius-md;
+    overflow: hidden;
+  }
+}

@@ -1,0 +1,22 @@
+// =============================================================================
+// Madime — Carte produit (placeholder — à aligner sur la maquette Figma)
+// =============================================================================
+
+.product-miniature {
+  .thumbnail-container {
+    border-radius: $radius-md;
+    overflow: hidden;
+    @include smooth(box-shadow);
+
+    &:hover { box-shadow: $shadow-md; }
+  }
+
+  .product-title {
+    font-weight: $fw-semibold;
+    @include line-clamp(2);
+
+    a { color: $ink-900; }
+  }
+
+  .price { color: $brand-primary; font-weight: $fw-bold; }
+}

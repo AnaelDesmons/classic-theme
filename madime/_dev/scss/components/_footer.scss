@@ -1,0 +1,13 @@
+// =============================================================================
+// Madime — Footer (placeholder — à aligner sur la maquette Figma)
+// =============================================================================
+
+#footer {
+  background-color: $ink-100;
+  color: $ink-700;
+  padding-block: $space-lg;
+
+  .footer-container { padding-top: 0; }
+
+  .links .h3 { color: $ink-900; }
+}

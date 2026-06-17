@@ -1,0 +1,19 @@
+// =============================================================================
+// Madime — Feuille de style principale (couche par-dessus le thème Classic)
+// -----------------------------------------------------------------------------
+// Build : depuis madime/_dev/  ->  npm run build   (compile vers
+//         ../assets/css/madime.css)
+//         npm run watch         (recompilation auto pendant le dev)
+// =============================================================================
+
+@import "tokens";
+@import "mixins";
+
+@import "base/reset";
+@import "base/typography";
+
+@import "components/buttons";
+@import "components/header";
+@import "components/footer";
+@import "components/product-card";
+@import "components/home";

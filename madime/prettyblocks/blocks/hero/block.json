@@ -1,0 +1,19 @@
+{
+  "name": "Hero Madime",
+  "description": "Bannière d'accueil pleine largeur : image de fond, titre, sous-titre et bouton.",
+  "code": "madime_hero",
+  "tab": "general",
+  "need_reload": true,
+  "templates": {
+    "default": "hero.tpl"
+  },
+  "config": {
+    "fields": {
+      "title":            { "type": "text",    "label": "Titre",            "default": "Bienvenue chez Madime" },
+      "subtitle":         { "type": "textarea","label": "Sous-titre",       "default": "" },
+      "background_image": { "type": "fileupload","label": "Image de fond",  "default": "" },
+      "cta_label":        { "type": "text",    "label": "Texte du bouton",  "default": "Découvrir" },
+      "cta_link":         { "type": "text",    "label": "Lien du bouton",   "default": "" }
+    }
+  }
+}

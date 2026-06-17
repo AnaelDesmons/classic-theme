@@ -1,0 +1,31 @@
+// =============================================================================
+// Madime — Boutons
+// =============================================================================
+
+.btn-primary {
+  background-color: $brand-primary;
+  border-color: $brand-primary;
+  border-radius: $radius-md;
+  font-weight: $fw-semibold;
+  @include smooth(background-color);
+
+  &:hover,
+  &:focus {
+    background-color: darken($brand-primary, 8%);
+    border-color: darken($brand-primary, 8%);
+  }
+}
+
+.btn-secondary {
+  background-color: $brand-secondary;
+  border-color: $brand-secondary;
+  border-radius: $radius-md;
+  color: $white;
+  font-weight: $fw-semibold;
+
+  &:hover,
+  &:focus {
+    background-color: darken($brand-secondary, 8%);
+    border-color: darken($brand-secondary, 8%);
+  }
+}

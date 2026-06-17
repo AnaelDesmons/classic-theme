@@ -1,0 +1,70 @@
+// =============================================================================
+// Madime — Design tokens
+// -----------------------------------------------------------------------------
+// ⚠️  PLACEHOLDERS. Ces valeurs sont à remplacer par les vraies valeurs de la
+//     maquette Figma "Madime" (couleurs, typo, espacements, breakpoints).
+//     Tant que les exports Figma ne sont pas fournis, on reste cohérent avec
+//     la base Classic afin que le thème reste fonctionnel.
+//
+//     Convention de remplissage :
+//       1. Récupérer les hex de la palette Figma          -> $brand-*, $ink-*
+//       2. Récupérer les familles + graisses de police    -> $font-*
+//       3. Récupérer l'échelle d'espacements              -> $space-*
+//       4. Récupérer les breakpoints                       -> $bp-*
+// =============================================================================
+
+// --- Couleurs : marque -------------------------------------------------------
+$brand-primary:    #24b9d7 !default; // TODO Figma
+$brand-secondary:  #f39d72 !default; // TODO Figma
+$brand-accent:     #f39d72 !default; // TODO Figma
+
+// --- Couleurs : neutres / texte ---------------------------------------------
+$ink-900:  #232323 !default; // titres
+$ink-700:  #363a42 !default; // texte fort
+$ink-500:  #7a7a7a !default; // texte courant
+$ink-300:  #dbdbdb !default; // bordures
+$ink-100:  #f6f6f6 !default; // fonds
+$white:    #ffffff !default;
+
+// --- Couleurs : états --------------------------------------------------------
+$state-success: #4cbb6c !default;
+$state-info:    #5bc0de !default;
+$state-warning: #ff9a52 !default;
+$state-danger:  #ff4c4c !default;
+
+// --- Typographie -------------------------------------------------------------
+// Manrope est livré avec Classic ; remplacer si Figma utilise une autre police.
+$font-base:     "Manrope", -apple-system, "Segoe UI", roboto, sans-serif !default; // TODO Figma
+$font-headings: $font-base !default; // TODO Figma
+
+$fw-regular:  400 !default;
+$fw-medium:   500 !default;
+$fw-semibold: 600 !default;
+$fw-bold:     700 !default;
+
+$fs-base: 1rem    !default; // 16px
+$fs-sm:   0.875rem !default;
+$fs-lg:   1.125rem !default;
+$fs-h1:   2.25rem  !default; // TODO Figma
+$fs-h2:   1.75rem  !default; // TODO Figma
+$fs-h3:   1.375rem !default; // TODO Figma
+
+// --- Espacements -------------------------------------------------------------
+$space-xs: 0.5rem  !default;
+$space-sm: 1rem    !default;
+$space-md: 1.5rem  !default;
+$space-lg: 2.5rem  !default;
+$space-xl: 4rem    !default;
+
+// --- Rayons / ombres ---------------------------------------------------------
+$radius-sm: 4px  !default; // TODO Figma
+$radius-md: 8px  !default; // TODO Figma
+$radius-lg: 16px !default; // TODO Figma
+$shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06) !default;
+$shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08) !default;
+
+// --- Breakpoints (alignés Bootstrap 4) --------------------------------------
+$bp-sm: 576px  !default;
+$bp-md: 768px  !default;
+$bp-lg: 992px  !default;
+$bp-xl: 1200px !default;

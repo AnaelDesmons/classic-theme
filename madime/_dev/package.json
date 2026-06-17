@@ -1,0 +1,18 @@
+{
+  "name": "madime-theme-dev",
+  "version": "1.0.0",
+  "description": "Outils de développement du thème PrestaShop Madime (enfant de Classic)",
+  "private": true,
+  "scripts": {
+    "build": "sass scss/madime.scss ../assets/css/madime.css --style=compressed --no-source-map",
+    "watch": "sass --watch scss/madime.scss:../assets/css/madime.css --style=expanded",
+    "lint": "stylelint \"scss/**/*.scss\""
+  },
+  "author": "Holi World",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "sass": "^1.79.0",
+    "stylelint": "^16.0.0",
+    "stylelint-config-standard-scss": "^13.0.0"
+  }
+}
